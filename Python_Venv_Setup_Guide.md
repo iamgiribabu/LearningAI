@@ -142,10 +142,14 @@ langchain-core
 langchain-huggingface
 langchain-ollama
 langchain-community
+langchain-groq
 
 # Hugging Face / Transformers
 huggingface-hub
 transformers
+
+# Vector Db
+Pinecone
 
 # OpenAI integration (only needed when using OpenAI through LangChain)
 langchain-openai
@@ -158,6 +162,10 @@ python-dotenv
 requests
 mypy-extensions
 numexpr
+pypdf
+mcp
+pywin32
+nest_asyncio
 ```
 
 **Choose only the integrations you use:**\
