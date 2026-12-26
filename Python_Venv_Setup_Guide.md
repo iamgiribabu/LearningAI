@@ -154,12 +154,22 @@ Pinecone
 # OpenAI integration (only needed when using OpenAI through LangChain)
 langchain-openai
 
+# Core API & Web Framework
+fastapi
+uvicorn[standard]
+python-dotenv
+requests
+numpy
+
+# Gemini Embeddings
+google-generativeai
+langchain-google-genai
+sentence-transformers
+
 # Common development and notebook tools
 ipykernel
 jupyter
 ipywidgets
-python-dotenv
-requests
 mypy-extensions
 numexpr
 pypdf

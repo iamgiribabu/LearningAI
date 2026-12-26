@@ -115,6 +115,9 @@ langchain
 langchain-openai
 langchain-ollama
 
+#RAG
+unstructured
+
 # Hugging Face
 transformers
 datasets
